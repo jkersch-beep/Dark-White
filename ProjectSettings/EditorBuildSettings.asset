@@ -50,6 +50,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/HouseRooms/Basement.unity
     guid: 7431da6010bf0d240b91ce6043b6489e
+  - enabled: 1
+    path: Assets/Scenes/HouseRooms/Attic2.unity
+    guid: 3ee005168327da347ae4bc0b4755ee99
+  - enabled: 1
+    path: Assets/Scenes/HouseRooms/Attic1.unity
+    guid: 934de06c850df504eb1083da83e1c2f0
+  - enabled: 1
+    path: Assets/Scenes/HouseRooms/Attic3.unity
+    guid: 65c0234021d5c7342801b53634310d5f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
