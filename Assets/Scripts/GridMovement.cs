@@ -9,6 +9,7 @@ public class GridMovement : MonoBehaviour
     // grid size, change if needed
     [SerializeField] private float gridSize = 1f;
     private bool isMoving = false;
+    public Animator animator;
 
     void Update()
     {
@@ -33,6 +34,10 @@ public class GridMovement : MonoBehaviour
             {
                 StartCoroutine(Move(Vector2.right));
             }
+
+            animator.SetBool("Walk Right", keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame);
+            animator.SetBool("Walk Left", keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame);
+
         }
 
         // keybind to reset the scene, we can add additional keybinds here if we want
@@ -108,6 +113,9 @@ public class GridMovement : MonoBehaviour
             {
                 hasSolidObstacle = true;
             }
+
+            animator.SetBool("Push Left", box);
+            animator.SetBool("Push Right", box);
 
         }
 

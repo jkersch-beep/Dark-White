@@ -134,7 +134,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &57221816
 Transform:
   m_ObjectHideFlags: 0
@@ -2218,15 +2218,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4244196224756569865, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_Color.b
-      value: 0.958446
+      value: 0.3735848
       objectReference: {fileID: 0}
     - target: {fileID: 4244196224756569865, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_Color.g
-      value: 0
+      value: 0.3735848
       objectReference: {fileID: 0}
     - target: {fileID: 4244196224756569865, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0.3735848
       objectReference: {fileID: 0}
     - target: {fileID: 4244196224756569865, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_SortingLayer
@@ -2242,7 +2242,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5822192123750729132, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: boxesRequired
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5997062422725364874, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2377,7 +2377,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1685471235
 Transform:
   m_ObjectHideFlags: 0
