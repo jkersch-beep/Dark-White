@@ -13,12 +13,14 @@ public class Dialogue : MonoBehaviour
     private int index;
     public Image portraitImageUI;
     public Image fullScreenUI;
+    public GameObject background;
     public Sprite[] portraits;
     public bool[] fullScreen;
 
     void Start()
     {
         textComponent.text = string.Empty;
+        background.SetActive(false);
         StartDialogue();
     }
 
@@ -47,6 +49,7 @@ public class Dialogue : MonoBehaviour
         index = 0;
         bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
         fullScreenUI.enabled = isFull;
+        background.SetActive(isFull);
         fullScreenUI.sprite = portraits[index];
         portraitImageUI.sprite = portraits[index];
         StartCoroutine(TypeLine());
@@ -70,6 +73,7 @@ public class Dialogue : MonoBehaviour
             textComponent.text = string.Empty;
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
             fullScreenUI.enabled = isFull;
+            background.SetActive(isFull);
             if (index < portraits.Length)
             {
                 fullScreenUI.sprite = portraits[index];
@@ -78,6 +82,7 @@ public class Dialogue : MonoBehaviour
             StartCoroutine(TypeLine());
         } else
         {
+            background.SetActive(false);
             gameObject.SetActive(false);
         }
     }
