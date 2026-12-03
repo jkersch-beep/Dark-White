@@ -93,6 +93,16 @@ public class PushableBox : MonoBehaviour
             box.transform.position = endPositions[box];
             box.isMoving = false;
         }
+
+        List<PushableBox> checkGroup = new List<PushableBox>();
+        foreach (var box in group)
+        {
+            if (box.enabled) {
+                box.CheckAdjacentBoxes(checkGroup);
+            }
+        }
+
+        CheckGroupFill(checkGroup);
     }
 
     // Box list management (i realize the name i gave this doesnt make sense anymore, im just too lazy to go back and change it since its working ngl)
@@ -123,5 +133,43 @@ public class PushableBox : MonoBehaviour
                 }
             }
         }
+    }
+
+    private void CheckGroupFill(List<PushableBox> group)
+    {
+        List<Hole> holesFound = new List<Hole>();
+        List<PushableBox> boxesReady = new List<PushableBox>();
+        List<Hole> holesReady = new List<Hole>();
+        foreach (var box in group)
+        {
+            Collider2D[] hits = Physics2D.OverlapCircleAll(box.transform.position, 0.2f);
+            Hole found = null;
+
+            foreach (var hit in hits)
+            {
+                if (hit == null)
+                {
+                    continue;
+                }
+                Hole hole = hit.GetComponent<Hole>();
+                if (hole != null && !hole.IsFilled && !holesFound.Contains(hole))
+                {
+                    found = hole;
+                    break;
+                }
+            }
+            if (found == null)
+            {
+                return;
+            }
+            holesFound.Add(found);
+            boxesReady.Add(box);
+            holesReady.Add(found);
+            }
+
+         for (int i = 0; i < boxesReady.Count; i++)
+         {
+            holesReady[i].FillHole(boxesReady[i]);
+         }
     }
 }

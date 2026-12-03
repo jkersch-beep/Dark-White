@@ -32,7 +32,7 @@ public class Hole : MonoBehaviour
         }
     }
 
-    private void FillHole(PushableBox box)
+    public void FillHole(PushableBox box)
     {
         // When a box is pushed into a hole, increase count, change box position below hole, make hole passable.
         boxesAdded++;

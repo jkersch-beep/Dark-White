@@ -60,6 +60,7 @@ public class GridMovement : MonoBehaviour
         {
             LockedDoor.TryInteractingWithObject();
             ItemSceneLoad.TryInteractingWithObject();
+            PictureShowcase.TryInteractingWithObject();
         }
 
         //use these to clear player prefs (specifically for keys)
