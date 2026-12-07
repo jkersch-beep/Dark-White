@@ -114,10 +114,6 @@ public class GridMovement : MonoBehaviour
             {
                 hasSolidObstacle = true;
             }
-
-            animator.SetBool("Push Left", box);
-            animator.SetBool("Push Right", box);
-
         }
 
         if (hasSolidObstacle)
@@ -132,11 +128,16 @@ public class GridMovement : MonoBehaviour
 
         if (targetBox != null)
         {
+            //Checking if the box push is successful.
             bool succPush = targetBox.TryPush(direction);
             if (!succPush)
             {
                 yield break;
             }
+
+            // Play the animation once the push is successful
+            animator.SetBool("Push Left", direction.x < 0);
+            animator.SetBool("Push Right", direction.x > 0);
         }
 
         // make sure to keep this AFTER the wall/box check
@@ -154,6 +155,9 @@ public class GridMovement : MonoBehaviour
 
         // here to ensure movement was to the right spot
         transform.position = endPosition;
+        // stopping the animation after the push is completed
+        animator.SetBool("Push Left", false);
+        animator.SetBool("Push Right", false);
 
         // keep at the end
         isMoving = false;
