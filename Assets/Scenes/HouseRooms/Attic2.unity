@@ -2384,7 +2384,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5822192123750729132, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: boxesRequired
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5997062422725364874, guid: bdc0a65440f74564992cc48041803154, type: 3}
       propertyPath: m_LocalPosition.x

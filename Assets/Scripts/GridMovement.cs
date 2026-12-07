@@ -40,6 +40,12 @@ public class GridMovement : MonoBehaviour
 
         }
 
+        //exit game button
+        if (keyboard.escapeKey.wasPressedThisFrame)
+        {
+            Application.Quit();
+        }
+
         // keybind to reset the scene, we can add additional keybinds here if we want
         if (keyboard.leftCtrlKey.wasPressedThisFrame)
         {

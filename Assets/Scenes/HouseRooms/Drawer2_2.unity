@@ -735,7 +735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6986988434861108263, guid: cb316217a6790cc469867b37f16dc8a4, type: 3}
       propertyPath: targetSpawnPos.x
-      value: -1.5
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 6986988434861108263, guid: cb316217a6790cc469867b37f16dc8a4, type: 3}
       propertyPath: targetSpawnPos.y
@@ -788,15 +788,15 @@ PrefabInstance:
       objectReference: {fileID: 72562260104432962, guid: e958b92586c70d243b20c6d8f42e074d, type: 3}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.b
-      value: 0.72156864
+      value: 0.93333334
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.g
-      value: 0.8666667
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0.023529412
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_SortingLayer
@@ -1555,6 +1555,34 @@ PrefabInstance:
     - target: {fileID: 2266507548623592250, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
       propertyPath: m_Name
       value: Item
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Size.x
+      value: 0.6165843
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5815923
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.034966707
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.053842664
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.62
+      objectReference: {fileID: 0}
+    - target: {fileID: 4757889430771841676, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2712,15 +2740,15 @@ PrefabInstance:
       objectReference: {fileID: 72562260104432962, guid: e958b92586c70d243b20c6d8f42e074d, type: 3}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.b
-      value: 0.72156864
+      value: 0.93333334
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.g
-      value: 0.8666667
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0.023529412
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_SortingLayer
@@ -2828,15 +2856,15 @@ PrefabInstance:
       objectReference: {fileID: 72562260104432962, guid: e958b92586c70d243b20c6d8f42e074d, type: 3}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.b
-      value: 0.72156864
+      value: 0.93333334
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.g
-      value: 0.8666667
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0.023529412
       objectReference: {fileID: 0}
     - target: {fileID: 4075556924194498107, guid: bc83752e90ab87043aa7986b3a8526aa, type: 3}
       propertyPath: m_SortingLayer
