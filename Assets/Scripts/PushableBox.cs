@@ -23,6 +23,22 @@ public class PushableBox : MonoBehaviour
         return group.Count > 1;
     }
 
+    private void Start()
+    {
+        StartCoroutine(HoleCheckDelay());
+    }
+
+    private IEnumerator HoleCheckDelay()
+    {
+        yield return null;
+        if (!isMoving && enabled)
+        {
+            List<PushableBox> groupCheck = new List<PushableBox>();
+            CheckAdjacentBoxes(groupCheck);
+            CheckGroupFill(groupCheck);
+        }
+    }
+
     public bool TryPush(Vector2 direction)
     {
         // check if the box is already moving (ensuring a box isnt accidentally pushed twice by the player)
