@@ -71,6 +71,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/HouseRooms/MaybeAttic.unity
     guid: d4262c0adb91e744783e26d5e98142a5
+  - enabled: 1
+    path: Assets/Scenes/HouseRooms/Void.unity
+    guid: f8248bed796b0b341bd8fe4d88312c0e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
