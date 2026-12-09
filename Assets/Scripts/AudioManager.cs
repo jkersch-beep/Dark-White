@@ -10,8 +10,6 @@ public class AudioManager : MonoBehaviour
     // Makes it so you can reuse script with different audio
     public string instanceName;
 
-    public AudioSource audioSource;
-    public string activationTag = "Player";
 
     private void Start()
     {
@@ -64,14 +62,6 @@ public class AudioManager : MonoBehaviour
             SceneManager.sceneLoaded -= OnSceneLoaded;
 
             DestroyImmediate(this.gameObject);
-        }
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.gameObject.tag == activationTag)
-        {
-            audioSource.Play();
         }
     }
 
