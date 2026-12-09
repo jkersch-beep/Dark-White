@@ -175,6 +175,7 @@ MonoBehaviour:
   textSpeed: 0.03
   portraitImageUI: {fileID: 7096708628973790221}
   fullScreenUI: {fileID: 19260762020680378}
+  background: {fileID: 0}
   portraits:
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   - {fileID: 8095563777171157972, guid: 3f7ae1d610abc494da4065283fe74d33, type: 3}
