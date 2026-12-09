@@ -4,14 +4,15 @@ using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
 {
-    [Tooltip("Names of the scenes this object should stay alive in when transitioning into")]
+    // Add scenes that music should continue to play in
     public List<string> sceneNames;
 
-    [Tooltip("A unique string identifier for this object, must be shared across scenes to work correctly")]
+    // Makes it so you can reuse script with different audio
     public string instanceName;
 
-    // for singleton-like behaviour: we need the first object created to check for other objects and delete them in the scene during a transition
-    // since Awake() callback preceded OnSceneLoaded(), place initialization code in Start()
+    public AudioSource audioSource;
+    public string activationTag = "Player";
+
     private void Start()
     {
         DontDestroyOnLoad(this.gameObject);
@@ -22,10 +23,10 @@ public class AudioManager : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // delete any potential duplicates that might be in the scene already, keeping only this one 
+        // Deletes any overlapping audio to make sure there is no echoing tracks
         CheckForDuplicateInstances();
 
-        // check if this object should be deleted based on the input scene names given 
+        // Checks to see if the audio is in the list to delete or not
         CheckIfSceneInList();
     }
 
@@ -65,4 +66,13 @@ public class AudioManager : MonoBehaviour
             DestroyImmediate(this.gameObject);
         }
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == activationTag)
+        {
+            audioSource.Play();
+        }
+    }
+
 }
