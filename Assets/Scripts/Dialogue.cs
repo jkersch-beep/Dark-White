@@ -9,12 +9,15 @@ public class Dialogue : MonoBehaviour
 {
     public TextMeshProUGUI textComponent;
     public string[] lines;
-    public float textSpeed = .1f;
+    public float textSpeed = .04f;
     private int index;
     public Image portraitImageUI;
     public Image fullScreenUI;
+    public Image QuinnPortraitUI;
     public GameObject background;
     public Sprite[] portraits;
+    public Sprite[] quinnportraits;
+    public Sprite[] fullportraits;
     public bool[] fullScreen;
 
     void Start()
@@ -50,8 +53,9 @@ public class Dialogue : MonoBehaviour
         bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
         fullScreenUI.enabled = isFull;
         background.SetActive(isFull);
-        fullScreenUI.sprite = portraits[index];
+        fullScreenUI.sprite = fullportraits[index];
         portraitImageUI.sprite = portraits[index];
+        QuinnPortraitUI.sprite = quinnportraits[index];
         StartCoroutine(TypeLine());
     }
 
@@ -76,8 +80,9 @@ public class Dialogue : MonoBehaviour
             background.SetActive(isFull);
             if (index < portraits.Length)
             {
-                fullScreenUI.sprite = portraits[index];
+                fullScreenUI.sprite = fullportraits[index];
                 portraitImageUI.sprite = portraits[index];
+                QuinnPortraitUI.sprite = quinnportraits[index];
             }
             StartCoroutine(TypeLine());
         } else
