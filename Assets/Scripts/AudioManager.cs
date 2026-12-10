@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
+using UnityEngine.Audio;
 
 public class AudioManager : MonoBehaviour
 {
@@ -10,6 +12,12 @@ public class AudioManager : MonoBehaviour
     // Makes it so you can reuse script with different audio
     public string instanceName;
 
+   // public AudioSource bell;
+
+  //  private void update()
+  // {
+  //     var keyboard = Keyboard.current;
+  //  }
 
     private void Start()
     {
@@ -64,5 +72,10 @@ public class AudioManager : MonoBehaviour
             DestroyImmediate(this.gameObject);
         }
     }
+
+ // if (keyboard.leftCtrlKey.wasPressedThisFrame)
+ //   {
+ //     bell.play()
+ //   }
 
 }

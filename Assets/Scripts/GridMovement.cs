@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.Audio;
 public class GridMovement : MonoBehaviour
 {
     // time the movement takes (can change if we want)
@@ -10,6 +11,12 @@ public class GridMovement : MonoBehaviour
     [SerializeField] private float gridSize = 1f;
     private bool isMoving = false;
     public Animator animator;
+   // public AudioSource audioSource;
+
+   // void start()
+   // {
+  //      audioSource.playOnAwake = true;
+  //  }
 
     void Update()
     {
@@ -21,6 +28,7 @@ public class GridMovement : MonoBehaviour
             if (keyboard.wKey.wasPressedThisFrame || keyboard.upArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.up));
+                
             }
             else if (keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame)
             {
@@ -46,10 +54,14 @@ public class GridMovement : MonoBehaviour
             Application.Quit();
         }
 
+
+
         // keybind to reset the scene, we can add additional keybinds here if we want
         if (keyboard.leftCtrlKey.wasPressedThisFrame)
         {
-            // clears the saved positions before the scene 
+
+          //  audioSource.playOnAwake = true;
+
             PositionSaver[] savers = FindObjectsByType<PositionSaver>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (PositionSaver saver in savers)
             {
