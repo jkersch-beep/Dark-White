@@ -11,12 +11,10 @@ public class GridMovement : MonoBehaviour
     [SerializeField] private float gridSize = 1f;
     private bool isMoving = false;
     public Animator animator;
-   // public AudioSource audioSource;
+    public AudioSource audioSource;
+    public AudioSource audioSource2;
 
-   // void start()
-   // {
-  //      audioSource.playOnAwake = true;
-  //  }
+
 
     void Update()
     {
@@ -28,19 +26,27 @@ public class GridMovement : MonoBehaviour
             if (keyboard.wKey.wasPressedThisFrame || keyboard.upArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.up));
+
+                audioSource.Play();
                 
             }
             else if (keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.down));
+
+                audioSource.Play();
             }
             else if (keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.left));
+
+                audioSource.Play();
             }
             else if (keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.right));
+
+                audioSource.Play();
             }
 
             animator.SetBool("Walk Right", keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame);
@@ -60,8 +66,6 @@ public class GridMovement : MonoBehaviour
         if (keyboard.leftCtrlKey.wasPressedThisFrame)
         {
 
-          //  audioSource.playOnAwake = true;
-
             PositionSaver[] savers = FindObjectsByType<PositionSaver>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (PositionSaver saver in savers)
             {
@@ -76,6 +80,8 @@ public class GridMovement : MonoBehaviour
                 hole.ClearHoleCount();
             }
             SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().name);
+
+
         }
 
         // keybind for interactions

@@ -1620,7 +1620,6 @@ GameObject:
   m_Component:
   - component: {fileID: 434256578}
   - component: {fileID: 434256577}
-  - component: {fileID: 434256579}
   m_Layer: 0
   m_Name: Audio
   m_TagString: Untagged
@@ -1671,33 +1670,6 @@ Transform:
   - {fileID: 1979498945}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &434256579
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 434256576}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f4c4eaa009e45a418a043bf24d604b1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sceneNames:
-  - EntryHouse
-  - Kitchen
-  - KitchenHall
-  - Bedroom
-  - Attic1
-  - Attic2
-  - Attic3
-  - Basement
-  - Drawer1Puzzle
-  - Drawer2
-  - Drawer2_2
-  - StudyRoom
-  - UnpackedRoom
-  instanceName: Bell Sound
 --- !u!1 &442292448
 GameObject:
   m_ObjectHideFlags: 0
@@ -3981,7 +3953,11 @@ PrefabInstance:
     - target: {fileID: 644003163551936538, guid: 33415ac61abd50643bd1284418ccf6a6, type: 3}
       propertyPath: audioSource
       value: 
-      objectReference: {fileID: 1979498944}
+      objectReference: {fileID: 1850965418}
+    - target: {fileID: 644003163551936538, guid: 33415ac61abd50643bd1284418ccf6a6, type: 3}
+      propertyPath: audioSource2
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 644003163551936538, guid: 33415ac61abd50643bd1284418ccf6a6, type: 3}
       propertyPath: moveDuration
       value: 0.15
@@ -4054,6 +4030,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8316934457451994916, guid: 33415ac61abd50643bd1284418ccf6a6, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 6418180475301049370, guid: aec323648d5103646b73c3d7e2e38b60, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5458,6 +5438,11 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!82 &1850965418 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 8316934457451994916, guid: 33415ac61abd50643bd1284418ccf6a6, type: 3}
+  m_PrefabInstance: {fileID: 1219080967}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1851018734
 PrefabInstance:
   m_ObjectHideFlags: 0
