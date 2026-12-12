@@ -12,7 +12,6 @@ public class GridMovement : MonoBehaviour
     private bool isMoving = false;
     public Animator animator;
     public AudioSource audioSource;
-    public AudioSource audioSource2;
 
 
 
@@ -51,6 +50,7 @@ public class GridMovement : MonoBehaviour
 
             animator.SetBool("Walk Right", keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame);
             animator.SetBool("Walk Left", keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame);
+            animator.SetBool("Walk Down", keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame);
 
         }
 
