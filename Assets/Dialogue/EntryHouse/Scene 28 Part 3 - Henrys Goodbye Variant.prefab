@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6341210993017904229
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 19.495056
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -21.204773
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 321293660567811151, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[0]'
+      value: "Quinn: \u201CI\u2019ll miss you Henry. Even though you\u2019re an old
+        man.\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: "Quinn: \u201COk, time to get out of here.\u201D "
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: "Quinn: \u201CThank you Henry. You\u2019ve helped me so much.\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: "Henry: \u201CIt\u2019s the least I can do, madame. I\u2019ve helped
+        the Rosewood family for years, and now it is my duty to help you.\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[4]'
+      value: "Quinn: \u201CWait. . . How old are you?\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[5]'
+      value: "Henry: \u201CThat is none of your concern, thank you.\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[6]'
+      value: "Quinn: \u201CFair enough. See ya on the other side.\u201D "
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'lines.Array.data[7]'
+      value: "Quinn: \u201CHopefully. . .\u201D "
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: portraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: fullScreen.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: ToggleFollowUpDialogue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'portraits.Array.data[0]'
+      value: 
+      objectReference: {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'portraits.Array.data[1]'
+      value: 
+      objectReference: {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'portraits.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2192825703115897007, guid: 000f6c9a0d4769140aee161a53738809, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'portraits.Array.data[5]'
+      value: 
+      objectReference: {fileID: 2192825703115897007, guid: 000f6c9a0d4769140aee161a53738809, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'portraits.Array.data[7]'
+      value: 
+      objectReference: {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: fullportraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: quinnportraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[0]'
+      value: 
+      objectReference: {fileID: -4022360778929731116, guid: ad1ba207f436602489ae9d87674815e2, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8095563777171157972, guid: 3f7ae1d610abc494da4065283fe74d33, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2073408315783030030, guid: 1f527cac1139dcc4191e261dc73f77d2, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[4]'
+      value: 
+      objectReference: {fileID: -6959989706086377185, guid: 3649fb5dc70eeee409dd8ec61f8e33d8, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[6]'
+      value: 
+      objectReference: {fileID: -1337439777307456290, guid: 8da5f059c26f4824ea19cf09d58d95ca, type: 3}
+    - target: {fileID: 1070382202084595925, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: 'quinnportraits.Array.data[7]'
+      value: 
+      objectReference: {fileID: 6779743152680196268, guid: 7db7638a0d2ebf440949bf355853b17f, type: 3}
+    - target: {fileID: 1246349229138657683, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}
+      propertyPath: m_Name
+      value: Scene 28 Part 3 - Henrys Goodbye Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a92bbacf26830a04ebbbaa23db99eafe, type: 3}

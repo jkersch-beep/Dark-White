@@ -107,6 +107,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemDetect
   detectItem: Box
   activateTP: {fileID: 0}
+  spawnSprite: {fileID: 0}
+  dialogue: {fileID: 0}
+  preventRespawn: 0
+  itemIDRequired: 
+  saveID: 
 --- !u!61 &4416404704608811133
 BoxCollider2D:
   m_ObjectHideFlags: 0
