@@ -11,6 +11,7 @@ public class GridMovement : MonoBehaviour
     private bool isMoving = false;
     public static bool StopMovement {get; set;}
     public Animator animator;
+    public AudioSource audioSource;
 
     void Update()
     {
@@ -22,18 +23,26 @@ public class GridMovement : MonoBehaviour
             if (keyboard.wKey.wasPressedThisFrame || keyboard.upArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.up));
+
+                audioSource.Play();
             }
             else if (keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.down));
+                
+                audioSource.Play();
             }
             else if (keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.left));
+                
+                audioSource.Play();
             }
             else if (keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.right));
+                
+                audioSource.Play();
             }
 
             animator.SetBool("Walk Right", keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame);
