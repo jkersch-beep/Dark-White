@@ -8753,7 +8753,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -9317,6 +9317,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Scene 1 - Opening
       objectReference: {fileID: 0}
+    - target: {fileID: 3938217271926929696, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 165.7744
+      objectReference: {fileID: 0}
+    - target: {fileID: 3938217271926929696, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 282.4565
+      objectReference: {fileID: 0}
+    - target: {fileID: 3938217271926929696, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -276.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3938217271926929696, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 19.4
+      objectReference: {fileID: 0}
     - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
       propertyPath: lines.Array.size
       value: 4
@@ -9419,19 +9435,59 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5249275762234129406, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 890.921
+      value: 653.3268
       objectReference: {fileID: 0}
     - target: {fileID: 5249275762234129406, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 424.0183
+      value: 310.9395
       objectReference: {fileID: 0}
     - target: {fileID: 5249275762234129406, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5
+      value: -94.3
       objectReference: {fileID: 0}
     - target: {fileID: 5249275762234129406, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 88.0396
+      value: 54.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5833087019506655320, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 790.5569
+      objectReference: {fileID: 0}
+    - target: {fileID: 5833087019506655320, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -97.997
+      objectReference: {fileID: 0}
+    - target: {fileID: 6714348051304693318, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 930.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 6714348051304693318, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 69.964
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947634879027414344, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 134.6458
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947634879027414344, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 285.1282
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947634879027414344, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 87.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947634879027414344, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 9.4777
+      objectReference: {fileID: 0}
+    - target: {fileID: 8651929642073588340, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_margin.x
+      value: 3.4761963
+      objectReference: {fileID: 0}
+    - target: {fileID: 8651929642073588340, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_margin.z
+      value: 149.95389
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
