@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7024533420224893843
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2949718756087782544, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_Name
+      value: Scene 3 - Broken Stairs Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'lines.Array.data[0]'
+      value: "Quinn: \u201CSeriously?\u201D"
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: "Quinn: \u201CI guess I\u2019ll look for something to fix this.\u201D "
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: "Quinn: \u201CUgh\u2026better start moving my stuff in.\u201C"
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: "Quinn: \u201CUgh\u2026better start moving my stuff in.\u201C"
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: portraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: fullScreen.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'fullScreen.Array.data[0]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'fullScreen.Array.data[1]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'fullScreen.Array.data[3]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: fullportraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: quinnportraits.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'quinnportraits.Array.data[0]'
+      value: 
+      objectReference: {fileID: 7461232558508278282, guid: c53ef2195f50b2040acfdfc5a2ffd911, type: 3}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'quinnportraits.Array.data[1]'
+      value: 
+      objectReference: {fileID: 7461232558508278282, guid: c53ef2195f50b2040acfdfc5a2ffd911, type: 3}
+    - target: {fileID: 3998826349193594326, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: 'quinnportraits.Array.data[3]'
+      value: 
+      objectReference: {fileID: -8360056497737764034, guid: 4264f142200b2b3418a8107dc07c00b8, type: 3}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 19.495056
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -21.204773
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4454371676002822476, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6fa1fa9840dd4e848b38ec23b2186f79, type: 3}
