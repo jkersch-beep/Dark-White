@@ -8,6 +8,7 @@ public class LockedDoor : MonoBehaviour
     // MATCH THIS TO THE ITEM THAT IS PICKED UP AND REQUIRED FOR THE DOOR
     [SerializeField] private string itemIDRequired = "TestingKey";
     //not required, just optional.
+    [SerializeField] private string secondItemIDReq = "";
     [SerializeField] private GameObject objectBlocking;
     // Also make sure to set this script on the interaction collider.
     [SerializeField] private Collider2D interactionCollider;
@@ -15,17 +16,29 @@ public class LockedDoor : MonoBehaviour
     [SerializeField] private GameObject replacementObject;
     [SerializeField] private GameObject InteractUI;
     [SerializeField] private GameObject LockedMessage;
+    [SerializeField] private Dialogue LockedDialogue;
+    [SerializeField] private Dialogue FinalDialogue;
+    [SerializeField] private Dialogue OptionalDialogue;
     private bool pathUnlocked = false;
+    private bool PreviousUnlock = false;
     private static LockedDoor objectInRange;
     private bool RequiresKey => !string.IsNullOrWhiteSpace(itemIDRequired);
+    private bool HasKey1 => !RequiresKey || PlayerInventory.HasItem(itemIDRequired);
+    private bool RequiresSecondKey => !string.IsNullOrWhiteSpace(secondItemIDReq);
+    private bool HasKey2 => !RequiresSecondKey || PlayerInventory.HasItem(secondItemIDReq);
+    private bool CanUnlock => HasKey1 && HasKey2;
 
     // Check if the door was already unlocked when entering scene. Unlock door if so.
     void Start()
     {
         InteractUI.SetActive(false);
-        LockedMessage.SetActive(false);
+        if (LockedMessage != null)
+        {
+            LockedMessage.SetActive(false);
+        }
         if (PlayerPrefs.GetInt(GetObjectSave(), 0) == 1)
         {
+            PreviousUnlock = true;
             UnlockOnStart();
         }
         else
@@ -50,11 +63,11 @@ public class LockedDoor : MonoBehaviour
 
             if (!pathUnlocked)
             {
-                if (!RequiresKey || PlayerInventory.HasItem(itemIDRequired))
+                if (CanUnlock || (OptionalDialogue != null && HasKey1) || (LockedDialogue != null))
                 {
                     InteractUI.SetActive(true);
                 }
-                else
+                else if (LockedMessage != null)
                 {
                     LockedMessage.SetActive(true);
                 }
@@ -71,7 +84,10 @@ public class LockedDoor : MonoBehaviour
             {
                 objectInRange = null;
                 InteractUI.SetActive(false);
-                LockedMessage.SetActive(false);
+                if (LockedMessage != null)
+                {
+                    LockedMessage.SetActive(false);
+                }
             }
         }
     }
@@ -89,12 +105,20 @@ public class LockedDoor : MonoBehaviour
     private void TryUnlock()
     {
         if (pathUnlocked) return;
-        if (!RequiresKey || PlayerInventory.HasItem(itemIDRequired))
+        if (CanUnlock)
         {
             pathUnlocked = true;
             PlayerPrefs.SetInt(GetObjectSave(), 1);
             PlayerPrefs.Save();
             UnlockOnStart();
+        }
+        else if (OptionalDialogue != null && HasKey1)
+        {
+            OptionalDialogue.ActivateDialogue();
+        }
+        else if (LockedDialogue != null)
+        {
+            LockedDialogue.ActivateDialogue();
         }
     }
 
@@ -110,6 +134,10 @@ public class LockedDoor : MonoBehaviour
         if (objectBlocking != null)
         {
             objectBlocking.SetActive(false);
+        }
+        if (FinalDialogue != null && !PreviousUnlock)
+        {
+            FinalDialogue.ActivateDialogue();
         }
     }
 

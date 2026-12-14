@@ -19,11 +19,20 @@ public class Dialogue : MonoBehaviour
     public Sprite[] quinnportraits;
     public Sprite[] fullportraits;
     public bool[] fullScreen;
+    [SerializeField] private bool ToggleFollowUpDialogue = false;
+    [SerializeField] private Dialogue FollowUpDialogue;
 
     void Start()
     {
         textComponent.text = string.Empty;
         background.SetActive(false);
+        gameObject.SetActive(false);
+    }
+
+    public void ActivateDialogue()
+    {
+        gameObject.SetActive(true);
+        GridMovement.StopMovement = true;
         StartDialogue();
     }
 
@@ -35,7 +44,7 @@ public class Dialogue : MonoBehaviour
         {
 
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
-            if (textComponent.text == lines[index] || isFull)
+            if (textComponent.text == lines[index])
             {
                 NextLine();
             }
@@ -49,6 +58,7 @@ public class Dialogue : MonoBehaviour
 
     void StartDialogue()
     {
+        textComponent.text = string.Empty;
         index = 0;
         bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
         fullScreenUI.enabled = isFull;
@@ -88,6 +98,11 @@ public class Dialogue : MonoBehaviour
         } else
         {
             background.SetActive(false);
+            GridMovement.StopMovement = false;
+            if (ToggleFollowUpDialogue)
+            {
+                FollowUpDialogue.ActivateDialogue();
+            }
             gameObject.SetActive(false);
         }
     }

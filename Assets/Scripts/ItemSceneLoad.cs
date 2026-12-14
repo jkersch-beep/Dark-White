@@ -13,9 +13,11 @@ public class ItemSceneLoad : MonoBehaviour
     [SerializeField] private GameObject InteractUI;
     [SerializeField] private GameObject LockedMessage;
     [SerializeField] private Vector2 targetSpawnPos;
+    [SerializeField] private Dialogue LockedDialogue;
     private static ItemSceneLoad objectInRange;
     public string sceneToLoad;
     private bool RequiresKey => !string.IsNullOrWhiteSpace(itemIDRequired);
+    private bool HasKey => !RequiresKey || PlayerInventory.HasItem(itemIDRequired);
 
     private void Start()
     {
@@ -30,7 +32,7 @@ public class ItemSceneLoad : MonoBehaviour
         {
             objectInRange = this;
 
-            if (!RequiresKey || PlayerInventory.HasItem(itemIDRequired))
+            if (HasKey || LockedDialogue != null)
             {
                 InteractUI.SetActive(true);
             }
@@ -46,10 +48,14 @@ public class ItemSceneLoad : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            if (objectInRange == this)
             {
                 objectInRange = null;
                 InteractUI.SetActive(false);
-                LockedMessage.SetActive(false);
+                if (LockedMessage != null)
+                {
+                    LockedMessage.SetActive(false);
+                }
             }
         }
     }
@@ -66,7 +72,7 @@ public class ItemSceneLoad : MonoBehaviour
     // Check if the player has the key and can unlock the door. TP after if so.
     private void TryUnlock()
     {
-        if (!RequiresKey || PlayerInventory.HasItem(itemIDRequired))
+        if (HasKey)
         {
             // this is to save the position before the new scene is loaded
             PositionSaver[] savers = FindObjectsByType<PositionSaver>(FindObjectsSortMode.None);
@@ -80,6 +86,10 @@ public class ItemSceneLoad : MonoBehaviour
             PlayerPrefs.Save();
 
             SceneManager.LoadScene(sceneToLoad);
+        }
+        else if (LockedDialogue != null)
+        {
+            LockedDialogue.ActivateDialogue();
         }
     }
 }
