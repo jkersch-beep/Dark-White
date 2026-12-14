@@ -10,7 +10,6 @@ public class GridMovement : MonoBehaviour
     // grid size, change if needed
     [SerializeField] private float gridSize = 1f;
     private bool isMoving = false;
-    public static bool StopMovement {get; set;}
     public Animator animator;
     public AudioSource audioSource;
 
@@ -20,7 +19,7 @@ public class GridMovement : MonoBehaviour
     {
         var keyboard = Keyboard.current;
         // this is the player movement
-        if (!isMoving && !StopMovement)
+        if (!isMoving)
         {
             // set up currently for keyboard only, can add controller if we want
             if (keyboard.wKey.wasPressedThisFrame || keyboard.upArrowKey.wasPressedThisFrame)
@@ -86,7 +85,7 @@ public class GridMovement : MonoBehaviour
         }
 
         // keybind for interactions
-        if (keyboard.eKey.wasPressedThisFrame && !StopMovement)
+        if (keyboard.eKey.wasPressedThisFrame)
         {
             LockedDoor.TryInteractingWithObject();
             ItemSceneLoad.TryInteractingWithObject();
