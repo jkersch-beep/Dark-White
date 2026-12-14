@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.Audio;
 public class GridMovement : MonoBehaviour
 {
     // time the movement takes (can change if we want)
@@ -11,6 +12,9 @@ public class GridMovement : MonoBehaviour
     private bool isMoving = false;
     public static bool StopMovement {get; set;}
     public Animator animator;
+    public AudioSource audioSource;
+
+
 
     void Update()
     {
@@ -22,22 +26,32 @@ public class GridMovement : MonoBehaviour
             if (keyboard.wKey.wasPressedThisFrame || keyboard.upArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.up));
+
+                audioSource.Play();
+                
             }
             else if (keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.down));
+
+                audioSource.Play();
             }
             else if (keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.left));
+
+                audioSource.Play();
             }
             else if (keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame)
             {
                 StartCoroutine(Move(Vector2.right));
+
+                audioSource.Play();
             }
 
             animator.SetBool("Walk Right", keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame);
             animator.SetBool("Walk Left", keyboard.aKey.wasPressedThisFrame || keyboard.leftArrowKey.wasPressedThisFrame);
+            animator.SetBool("Walk Down", keyboard.sKey.wasPressedThisFrame || keyboard.downArrowKey.wasPressedThisFrame);
 
         }
 
@@ -47,10 +61,12 @@ public class GridMovement : MonoBehaviour
             Application.Quit();
         }
 
+
+
         // keybind to reset the scene, we can add additional keybinds here if we want
         if (keyboard.leftCtrlKey.wasPressedThisFrame)
         {
-            // clears the saved positions before the scene 
+
             PositionSaver[] savers = FindObjectsByType<PositionSaver>(FindObjectsInactive.Include, FindObjectsSortMode.None);
             foreach (PositionSaver saver in savers)
             {
@@ -65,6 +81,8 @@ public class GridMovement : MonoBehaviour
                 hole.ClearHoleCount();
             }
             SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().name);
+
+
         }
 
         // keybind for interactions
