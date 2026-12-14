@@ -6,7 +6,6 @@ public class CollectibleItem : MonoBehaviour
     // PLEASE UPDATE THE ITEM ID TO MATCH WHATEVER ITEM IT IS ATTATCHED TO.
     // ALSO MAKE SURE EACH ITEM HAS A UNIQUE ID.
     [SerializeField] private string itemID = "TestingKey";
-    [SerializeField] private Dialogue CollectDialogue;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,10 +25,6 @@ public class CollectibleItem : MonoBehaviour
             PlayerPrefs.Save();
             PlayerInventory.AddItem(itemID);
             gameObject.SetActive(false);
-            if (CollectDialogue != null)
-            {
-                CollectDialogue.ActivateDialogue();
-            }
         }
     }
 
