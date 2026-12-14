@@ -550,7 +550,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.36, y: 1}
+    oldSize: {x: 0.48, y: 1.3333334}
     newSize: {x: 0.36, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1318,9 +1318,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 699405875}
     - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_FlipY
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -8290376882183902866, guid: c5de927c148d3604fa9e233292c17a34, type: 3}
+      objectReference: {fileID: 1183701959172765847, guid: 43ec16179f7812144bda51cffbdebb66, type: 3}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
       propertyPath: m_SortingLayer
       value: 5
@@ -2826,7 +2842,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.46, y: 1}
+    oldSize: {x: 0.61333334, y: 1.3333334}
     newSize: {x: 0.46, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
