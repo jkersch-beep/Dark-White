@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
@@ -10,6 +11,17 @@ public class AudioManager : MonoBehaviour
     // Makes it so you can reuse script with different audio
     public string instanceName;
 
+    public AudioSource audioSource;
+
+    void Update()
+    {
+        var keyboard = Keyboard.current;
+
+        if (keyboard.leftCtrlKey.wasPressedThisFrame)
+        {
+            audioSource.Play();
+        }
+    }
 
     private void Start()
     {
