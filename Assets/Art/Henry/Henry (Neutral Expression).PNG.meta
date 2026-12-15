@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 000f6c9a0d4769140aee161a53738809
+guid: 7d907605094c22c4899896d127ca1e0f
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -103,10 +103,10 @@ TextureImporter:
       name: Henry (Neutral Expression)_0
       rect:
         serializedVersion: 2
-        x: 608
-        y: 69
-        width: 858
-        height: 1946
+        x: 543
+        y: 0
+        width: 1043
+        height: 2002
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
