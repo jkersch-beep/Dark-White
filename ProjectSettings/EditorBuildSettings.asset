@@ -74,6 +74,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/HouseRooms/Void.unity
     guid: f8248bed796b0b341bd8fe4d88312c0e
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: c2c465f175c77e64a8eccc6b733da698
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
