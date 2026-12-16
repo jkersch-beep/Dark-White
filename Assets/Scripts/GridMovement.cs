@@ -86,11 +86,11 @@ public class GridMovement : MonoBehaviour
         }
 
         //use these to clear player prefs (specifically for keys)
-        if (keyboard.rKey.wasPressedThisFrame)
-        {
-            PlayerPrefs.DeleteAll();
-            PlayerPrefs.Save();
-        }
+       // if (keyboard.rKey.wasPressedThisFrame)
+       // {
+       //     PlayerPrefs.DeleteAll();
+       //     PlayerPrefs.Save();
+       // }
     }
 
     // this is for the actual grid movement

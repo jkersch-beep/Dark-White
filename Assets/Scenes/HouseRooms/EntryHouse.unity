@@ -21426,8 +21426,7 @@ MonoBehaviour:
   - "Henry: \u201C'Weird' indeed. The answers you seek lay hidden further within
     this house.\""
   - "Henry: \u201CMight I suggest you explore the attic? You\u2019ll find the door
-    in the room behind you.\u201Dek lay hidden further within this house. Might I
-    suggest you explore the attic? You\u2019ll find the door in the room behind you.\u201D"
+    in the room behind you.\u201D"
   textSpeed: 0.04
   portraitImageUI: {fileID: 498886148}
   fullScreenUI: {fileID: 542564727}
