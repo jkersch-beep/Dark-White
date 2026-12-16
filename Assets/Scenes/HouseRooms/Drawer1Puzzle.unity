@@ -1623,6 +1623,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8498422409301842995}
     - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.g
+      value: 0.9102132
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978181953058756830, guid: 941d9aaaa1000044d8375157cb4352b1, type: 3}
       propertyPath: m_SortingLayer
       value: 5
       objectReference: {fileID: 0}
@@ -4094,6 +4110,9 @@ MonoBehaviour:
   fullportraits:
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   fullScreen: 00
+  toggleCredits: 
+  toggleAudio: 
+  audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
 --- !u!1 &7665505707049125237
@@ -4144,6 +4163,9 @@ MonoBehaviour:
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   fullScreen: 0000
+  toggleCredits: 
+  toggleAudio: 
+  audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
 --- !u!4 &9178268108194476201
