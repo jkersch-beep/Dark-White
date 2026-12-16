@@ -10649,6 +10649,7 @@ MonoBehaviour:
   fullScreen: 0000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 1
   FollowUpDialogue: {fileID: 2117770513}
@@ -17076,6 +17077,7 @@ MonoBehaviour:
   fullScreen: 0101
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -18389,6 +18391,7 @@ MonoBehaviour:
   fullScreen: 0000000000000000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -19252,6 +19255,7 @@ MonoBehaviour:
   fullScreen: 00
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -19296,6 +19300,7 @@ MonoBehaviour:
   fullScreen: 0000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -19496,6 +19501,7 @@ MonoBehaviour:
   fullScreen: 0000000000000000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -19664,6 +19670,7 @@ MonoBehaviour:
   fullScreen: 000000000000000000000000000000000000000000000000
   toggleCredits: 
   toggleAudio: 010000000000000000000000000000000000000000000000
+  toggleMenu: 
   audioSource: {fileID: 1547794331}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -19920,6 +19927,7 @@ MonoBehaviour:
   fullScreen: 00000000000000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -20332,6 +20340,7 @@ MonoBehaviour:
   fullScreen: 00
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 1
   FollowUpDialogue: {fileID: 6516720893312733543}
@@ -20385,6 +20394,7 @@ MonoBehaviour:
   fullScreen: 0000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -20634,6 +20644,7 @@ MonoBehaviour:
   fullScreen: 01
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 1
   FollowUpDialogue: {fileID: 433963172431716610}
@@ -20671,6 +20682,7 @@ MonoBehaviour:
   fullScreen: 0101
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 1
   FollowUpDialogue: {fileID: 8679927461700388708}
@@ -20824,6 +20836,7 @@ MonoBehaviour:
   fullScreen: 000000000000
   toggleCredits: 
   toggleAudio: 010000000000
+  toggleMenu: 
   audioSource: {fileID: 120507993}
   ToggleFollowUpDialogue: 1
   FollowUpDialogue: {fileID: 1146676523}
@@ -20988,6 +21001,7 @@ MonoBehaviour:
   fullScreen: 00
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -21102,6 +21116,7 @@ MonoBehaviour:
   - "Quinn: \u201CLet\u2019s get this over with.\u201D"
   - "Lawyer: \u201CThe house is yours now! . . . Good luck.\u201D"
   - "Quinn: \u201CUgh\u2026better start moving my stuff in.\u201C"
+  - 'Press the Left [Ctrl] button to reset a puzzle. '
   textSpeed: 0.04
   portraitImageUI: {fileID: 7673905092229522566}
   fullScreenUI: {fileID: 3234262617040722826}
@@ -21112,19 +21127,23 @@ MonoBehaviour:
   - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
   - {fileID: -8467534065448864157, guid: 1bcc7daba4be758468ef23332e6a521f, type: 3}
   - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
+  - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
   quinnportraits:
   - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
   - {fileID: -8360056497737764034, guid: 4264f142200b2b3418a8107dc07c00b8, type: 3}
   - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
   - {fileID: -8360056497737764034, guid: 4264f142200b2b3418a8107dc07c00b8, type: 3}
+  - {fileID: -3551381619991721684, guid: 3d629565bafd5114a838d855919ac671, type: 3}
   fullportraits:
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   - {fileID: -3316317201029572943, guid: 26290b54b2979cf41a7d23541a900bf6, type: 3}
   - {fileID: 3624866347946344358, guid: 9004b2400e06c5b4b9db86fd2895c4ea, type: 3}
   - {fileID: 3624866347946344358, guid: 9004b2400e06c5b4b9db86fd2895c4ea, type: 3}
-  fullScreen: 01010100
+  - {fileID: 3624866347946344358, guid: 9004b2400e06c5b4b9db86fd2895c4ea, type: 3}
+  fullScreen: 0101010000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -21165,6 +21184,7 @@ MonoBehaviour:
   fullScreen: 010101
   toggleCredits: 000001
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -21258,6 +21278,7 @@ MonoBehaviour:
   fullScreen: 00000000000000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -21394,10 +21415,10 @@ MonoBehaviour:
   - "Quinn: \u201CI was never afraid of you. I just didn\u2019t like that you keep
     popping up out of nowhere.\u201D"
   - "Henry: \u201CAll the same, I am pleased to have not startled you this time.\u201D"
-  - Henry is observing something on the wall.
+  - Henry is observing a photo.
   - "Henry: \u201CQuite the resemblance, don\u2019t you think?\u201D"
   - "Quinn: \u201CHuh? What do you mean?\u201D"
-  - Henry moves to the side so that Quinn can see.
+  - Henry hands Quinn the photo.
   - "Quinn: \u201CIs that?\u201D"
   - "Henry: \u201CYour great-grandparents, yes.\u201D"
   - "Quinn: \u201CGreat-grandmother looks like. . . me.\u201D"
@@ -21463,6 +21484,7 @@ MonoBehaviour:
   fullScreen: 000000000000000001010101010101
   toggleCredits: 
   toggleAudio: 010000000000000000000000000000
+  toggleMenu: 
   audioSource: {fileID: 1547794331}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}
@@ -21499,6 +21521,7 @@ MonoBehaviour:
   fullScreen: 0000
   toggleCredits: 
   toggleAudio: 
+  toggleMenu: 
   audioSource: {fileID: 0}
   ToggleFollowUpDialogue: 0
   FollowUpDialogue: {fileID: 0}

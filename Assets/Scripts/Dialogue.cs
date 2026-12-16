@@ -22,6 +22,7 @@ public class Dialogue : MonoBehaviour
     public bool[] fullScreen;
     public bool[] toggleCredits;
     public bool[] toggleAudio;
+    public bool[] toggleMenu;
     [SerializeField] AudioSource audioSource;
     [SerializeField] private bool ToggleFollowUpDialogue = false;
     [SerializeField] private Dialogue FollowUpDialogue;
@@ -50,6 +51,7 @@ public class Dialogue : MonoBehaviour
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
             bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
             bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
+            bool isMenu = (toggleMenu != null && index < toggleMenu.Length && toggleMenu[index]);
             if (textComponent.text == lines[index])
             {
                 NextLine();
@@ -69,10 +71,15 @@ public class Dialogue : MonoBehaviour
         bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
         bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
         bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
+        bool isMenu = (toggleMenu != null && index < toggleMenu.Length && toggleMenu[index]);
         fullScreenUI.enabled = isFull;
         if (isCredits)
         {
             SceneManager.LoadScene("CreditScene");
+        }
+        if (isMenu)
+        {
+            SceneManager.LoadScene("MainMenu");
         }
         if (isAudio && audioSource != null)
         {
@@ -104,6 +111,7 @@ public class Dialogue : MonoBehaviour
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
             bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
             bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
+            bool isMenu = (toggleMenu != null && index < toggleMenu.Length && toggleMenu[index]);
             fullScreenUI.enabled = isFull;
             background.SetActive(isFull);
             if (isCredits)
@@ -113,6 +121,10 @@ public class Dialogue : MonoBehaviour
             if (isAudio && audioSource != null)
             {
                 audioSource.Play();
+            }
+            if (isMenu)
+            {
+                SceneManager.LoadScene("MainMenu");
             }
             if (index < portraits.Length)
             {
