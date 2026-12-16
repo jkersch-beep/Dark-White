@@ -4,6 +4,7 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class Dialogue : MonoBehaviour
 {
@@ -19,6 +20,9 @@ public class Dialogue : MonoBehaviour
     public Sprite[] quinnportraits;
     public Sprite[] fullportraits;
     public bool[] fullScreen;
+    public bool[] toggleCredits;
+    public bool[] toggleAudio;
+    [SerializeField] AudioSource audioSource;
     [SerializeField] private bool ToggleFollowUpDialogue = false;
     [SerializeField] private Dialogue FollowUpDialogue;
 
@@ -44,6 +48,8 @@ public class Dialogue : MonoBehaviour
         {
 
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
+            bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
+            bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
             if (textComponent.text == lines[index])
             {
                 NextLine();
@@ -60,8 +66,18 @@ public class Dialogue : MonoBehaviour
     {
         textComponent.text = string.Empty;
         index = 0;
+        bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
+        bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
         bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
         fullScreenUI.enabled = isFull;
+        if (isCredits)
+        {
+            SceneManager.LoadScene("CreditScene");
+        }
+        if (isAudio && audioSource != null)
+        {
+            audioSource.Play();
+        }
         background.SetActive(isFull);
         fullScreenUI.sprite = fullportraits[index];
         portraitImageUI.sprite = portraits[index];
@@ -86,8 +102,18 @@ public class Dialogue : MonoBehaviour
             index++;
             textComponent.text = string.Empty;
             bool isFull = (fullScreen != null && index < fullScreen.Length && fullScreen[index]);
+            bool isAudio = (toggleAudio != null && index < toggleAudio.Length && toggleAudio[index]);
+            bool isCredits = (toggleCredits != null && index < toggleCredits.Length && toggleCredits[index]);
             fullScreenUI.enabled = isFull;
             background.SetActive(isFull);
+            if (isCredits)
+            {
+                SceneManager.LoadScene("CreditScene");
+            }
+            if (isAudio && audioSource != null)
+            {
+                audioSource.Play();
+            }
             if (index < portraits.Length)
             {
                 fullScreenUI.sprite = fullportraits[index];
